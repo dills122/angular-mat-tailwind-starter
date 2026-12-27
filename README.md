@@ -1,52 +1,22 @@
-# Angular Material TailwindCSS Starter
+# Angular Material and Tailwind CSS starter
 
-A modern Angular 20+ starter template that combines [Angular Material](https://material.angular.io/) and [Tailwind CSS](https://tailwindcss.com/) for rapid UI development. This template is pre-configured with best practices, theming, and a clean project structure—helping you jumpstart your next Angular project with minimal setup.
+Start an Angular 20 app with Angular Material, Tailwind CSS, Jest, ESLint and Prettier. The starter includes standalone components and SCSS theming.
 
-## Overview
+## Run locally
 
-This starter provides:
+Use Node.js 22.12 or later in the 22.x series and pnpm 10.13.1.
 
-- Angular 20+ with standalone components and signals
-- Angular Material 3 theming and components
-- Tailwind CSS utility classes and configuration
-- Pre-configured SCSS and Material theming
-- Example layout, routing, and component structure
-- Ready-to-use build, test, and lint scripts
-
-## Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- [pnpm](https://pnpm.io/) or [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
-- [Angular CLI](https://angular.dev/tools/cli) (`npm install -g @angular/cli`)
-
-### Installation
-
-Clone this repository and install dependencies:
-
-```bash
-git clone https://github.com/your-username/angular-mat-tailwind-starter.git
+```sh
+git clone https://github.com/dills122/angular-mat-tailwind-starter.git
 cd angular-mat-tailwind-starter
-
-nvm install lts/jod
-nvm use lts/jod
-
 pnpm install
-
-pnpm start
-pnpm test
-pnpm check #linter/formating all-in-one
-```
-
-### Running the Development Server
-
-Start the local dev server:
-
-```bash
 pnpm start
 ```
 
-Open your browser at [http://localhost:4200](http://localhost:4200) to view the app. The server reloads automatically on file changes.
+Open [localhost:4200](http://localhost:4200/).
 
----
+## Development
+
+- `pnpm test` runs the Jest suite.
+- `pnpm build` builds the app.
+- `pnpm lint` checks the source with ESLint.
